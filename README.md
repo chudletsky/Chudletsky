@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋![Chance Banner](./20261222214615_67اسم_بدون_اسم.png)
 
 <!--
 **chudletsky/Chudletsky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
