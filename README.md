@@ -13,9 +13,6 @@ Come decorate my tree!
 </a>
 
 </div>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/<chudletsky>/<chudletsky>/main/assets/chanc3-pony-town.png" alt="Chanc3 pony town" width="700" />
-</p>
 
 
 
