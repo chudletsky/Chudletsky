@@ -12,6 +12,4 @@ Come decorate my tree!
   <img src="https://img.shields.io/badge/🎄-Decorate%20My%20Tree-8B2635?style=for-the-badge">
 </a>
 
-<p align="center">
-  <img src="PASTE_VERIFIED_IMAGE_URL_HERE" alt="Chanc3 pony town" width="700" />
-</p>
+<img src="PASTE-YOUR-IMAGE-URL-HERE" width="100%">
