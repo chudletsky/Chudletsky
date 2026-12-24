@@ -16,6 +16,4 @@ Come decorate my tree!
   <img src="./بدون%20اسم67_20261222214615.png" alt="Chance Banner" width="100%">
 </p>
 <div align="center">
-<p align="center">
-  <img src="./assets/chanc3-ponytown.jpg" alt="Chance pony town pixel art banner" width="720" />
-</p>
+<p align="center"
