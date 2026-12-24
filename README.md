@@ -13,3 +13,9 @@ Come decorate my tree!
 </a>
 
 <img src="PASTE-YOUR-IMAGE-URL-HERE" width="100%">
+
+<p align="center">
+  <a href="https://github.com/chudletsky">
+    <img src="https://raw.githubusercontent.com/chudletsky/chudletsky/main/chance-banner.png" alt="Chance Banner" style="width:100%; max-width:1000px;">
+  </a>
+</p>
