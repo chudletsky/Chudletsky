@@ -19,7 +19,8 @@ Come decorate my tree!
   <img src="https://raw.githubusercontent.com/chudletsky/Chudletsky/main/%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D8%B3%D9%8567_20261222214615.png" width="100%" alt="Chance Banner">
 </div>
 
-https://raw.githubusercontent.com/chudletsky/chudletsky/main/1000006875.png
+![Chance Banner](./chance-banner.png)
+
 
 
 
