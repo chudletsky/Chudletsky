@@ -14,6 +14,12 @@ Come decorate my tree!
 
 </div>
 
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/<YOUR-USERNAME>/<YOUR-USERNAME>/main/assets/chanc3-pony-town.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/<YOUR-USERNAME>/<YOUR-USERNAME>/main/assets/chanc3-pony-town.png" />
+    <img alt="Chanc3 pony town" src="https://raw.githubusercontent.com/<YOUR-USERNAME>/<YOUR-USERNAME>/main/assets/chanc3-pony-town.png" width="700" />
+  </picture>
+</p>
 
 
