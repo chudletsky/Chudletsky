@@ -13,12 +13,9 @@ Come decorate my tree!
 </a>
 
 </div>
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/chudletsky/Chudletsky/main/%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D8%B3%D9%8567_20261222214615.png" width="100%" alt="Chance Banner">
-</div>
-<img src="PASTE-YOUR-IMAGE-URL-HERE" width="100%">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/<chudletsky>/<chudletsky>/main/assets/chanc3-pony-town.png" alt="Chanc3 pony town" width="700" />
+</p>
 
 
 
