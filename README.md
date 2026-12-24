@@ -18,5 +18,3 @@ Come decorate my tree!
 <div align="center">
   <img src="./chance-banner.png" width="100%" alt="Chance Banner">
 </div>
-
-
