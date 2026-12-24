@@ -15,3 +15,6 @@ Come decorate my tree!
 <p align="center">
   <img src="./بدون%20اسم67_20261222214615.png" alt="Chance Banner" width="100%">
 </p>
+<div align="center">
+  <img src="./chance-pony-town.png" width="100%" alt="Chance Pony Town">
+</div>
