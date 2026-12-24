@@ -17,8 +17,3 @@ Come decorate my tree!
 </p>
 <div align="center">
 <p align="center"
-<p align="center">
-  <a href="https://github.com/YOUR-USERNAME">
-    <img src="./assets/chanc3-ponytown.jpg" alt="Chanc3 pony town pixel art banner" width="720" />
-  </a>
-</p>
