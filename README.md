@@ -1,6 +1,6 @@
 
 
-# 🎲 Welcome to my profile!
+# `` ☘  ꥟  🎲 Welcome to my profile!
 ### Chance kin ★
 <div align="center">
 
@@ -17,6 +17,3 @@ Come decorate my tree!
 </p>
 <div align="center">
 <p align="center"
-<p align="center">
-  <img src="./chance-pony-town.png" width="100%" alt="Chance Pony Town">
-</p>
