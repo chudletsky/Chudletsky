@@ -17,10 +17,6 @@ Come decorate my tree!
 </p>
 <div align="center">
 <p align="center"
-<p align="center">
-  <img src="./YOUR-COLLAGE-FILE.png" alt="Welcome Chance banner" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./1000006882.jpg" alt="Chanc3 pony town pixel art banner" width="720" />
-</p>
+<div align="center">
+  <img src="./chance-pony-town.png" width="100%" alt="Chance Pony Town">
+</div>
