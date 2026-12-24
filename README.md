@@ -13,3 +13,7 @@ Come decorate my tree!
 </a>
 
 </div>
+
+<div align="center">
+  <img src="./chance-banner.png" alt="Chance Pony Town Banner" width="100%">
+</div>
