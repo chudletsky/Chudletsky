@@ -20,7 +20,7 @@ Come decorate my tree!
 </div>
 
 
+![Chance Banner](./YOUR-FILENAME.png)
 
-https://raw.githubusercontent.com/chudletsky/Chudletsky/main/بدون%20اسم67_20261222214615.png
 
 
