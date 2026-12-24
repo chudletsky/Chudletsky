@@ -15,7 +15,11 @@ Come decorate my tree!
 </div>
 
 
-![Chance Banner](./chance-banner.png)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/chudletsky/chudletsky/main/1000006875.png" alt="Chance Pony Town" width="100%">
+</div>
+
 
 
 
